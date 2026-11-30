@@ -12,11 +12,8 @@ Para más temas visitar su [Repositorio](https://https://github.com/rejarevaldy/
 * [1. Información del Sistema](#información-del-sistema)
 * [2. Capturas](#capturas)
 * [3. Dotfiles y archivos](#dotfiles-y-archivos)
-* [4. Preparación inicial](#preparación-inicial)
-* [5. Fuentes](#fuentes)
-* [6. Tema](#tema)
-* [7. Herramientas](#herramientas)
-* [8. Atajos](#atajos)
+* [4. Fuentes](#fuentes)
+* [5. Tema](#tema)
 
 ## Información del Sistema
 
@@ -50,42 +47,6 @@ Estos son los archivos incluídos en este repositorio:
 - Configuración para Fastfetch
 - Fondos de pantalla
 
-## Preparación inicial
-
-- Actualizar sistema, paquetes y repositorios
-
-```
-sudo dnf upgrade
-```
-
-- Agregar y habilitar repositorios RPM Fusion
-
-```
-sudo dnf install https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
-```
-
-```
-sudo dnf config-manager setopt fedora-cisco-openh264.enabled=1
-```
-
-- Instalar git
-
-```
-sudo dnf install git
-```
-
-- Desinstalar dnfdragora y dnfdragora-updater
-
-```
-sudo dnf remove dnfdragora dnfdragora-updater
-```
-
-- Instalar gnome-software para flatpacks
-
-```
-sudo dnf install gnome-software
-```
-
 ## Fuentes
 
 ```
@@ -107,30 +68,3 @@ En mi experiencia, dependiendo del orden de la personlización de los elementos 
 1.  En Estilo, luego Tema y aplicar Fluent-Dark
 2.  En Estilo, en Tipografía del título aplicar Inconsolata Regular 11pt
 3.  En Estilo, en Alineación del título escoger Izquierda y en distribución de los botones colocar menú, título, minimizar, maximizar y cerrar.
-
-## Herramientas
-
-- Paquetes para manejo de archivos comprimidos
-
-```
-# archivos .rar solo pueden visualizarse y extraerse, no creados  
-sudo dnf install zip unzip unrar p7zip pzip-plugins zstd
-```
-
-- LightDM GTK Greeter para interfaz de inicio e ingreso de credenciales
-
-```
-sudo dnf install lightdm-gtk-greeter-settings
-```
-
-## Atajos
-
-- Historial portapapeles
-
-```
-# Super + V
-# Comando para llamar ventana emergente
-xfce4-popup-clipman
-```
-
-&nbsp;
